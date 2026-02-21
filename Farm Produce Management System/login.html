@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login • FarmManage</title>
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <style>
+    /* additional login styles */
+    .login-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(180deg, #e9f7ee 0%, #f6fffa 100%);
+      padding: 20px;
+    }
+
+    .login-box {
+      width: 100%;
+      max-width: 420px;
+      background: white;
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+      border: 1px solid var(--border);
+      animation: fadeIn 0.5s ease;
+    }
+
+    .login-box h1 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: var(--accent-dark);
+    }
+
+    .login-box p {
+      text-align: center;
+      margin-bottom: 25px;
+      color: var(--muted);
+    }
+
+    .login-field {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .login-field label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .login-field input {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: white;
+      font-weight: 600;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+
+    .login-btn:hover {
+      background: var(--accent-dark);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-box">
+  
+    <h1>FarmManage</h1>
+    <p>Sign in to continue</p>
+
+    <form onsubmit="event.preventDefault(); window.location.href='index.html';">
+
+      <div class="login-field">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="login-field">
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required />
+      </div>
+
+      <button class="login-btn" type="submit">Login</button>
+
+    </form>
+
+  </div>
+</div>
+
+</body>
+</html>
